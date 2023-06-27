@@ -1,4 +1,6 @@
 
+[캠퍼스 핵데이 Java 코딩 컨벤션](https://naver.github.io/hackday-conventions-java/)
+
 ## 이름
 
 1. 식별자에는 영문/숫자/언더스코어만 허용
