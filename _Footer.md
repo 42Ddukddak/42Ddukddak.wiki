@@ -1,4 +1,4 @@
-출처 [캠퍼스 핵데이 java코딩 컨벤션](https://naver.github.io/hackday-conventions-java/)
+
 
 ## 이름
 
