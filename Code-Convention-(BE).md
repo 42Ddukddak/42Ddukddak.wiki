@@ -1,4 +1,4 @@
-
+기본적으로 42Seoul의 norm을 따르며, java와 관련한 추가적인 사항들은 다음의 문서를 따릅니다.
 [캠퍼스 핵데이 Java 코딩 컨벤션](https://naver.github.io/hackday-conventions-java/)
 
 ## 이름
