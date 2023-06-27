@@ -51,18 +51,18 @@ private int accessToken;
 들여쓰기가 필요할 때 고려하는 규칙
 
 1. 4개의 빈칸을 들여쓰기 단위로 사용한다
-2. 한줄의 길이는 80자 내로 하는 것이 좋다 -> 터미널과 툴에서 다룰 수 없기 떄문
+2. 한줄의 길이는 80자 내로 하는 것이 좋다 -> 터미널과 Tool에서 다룰 수 없기 때문
 
 ## 줄 나누기
 하나의 식이 한줄에 들어가지 않을 때 다음과 같은 원칙을 따른다
 ```java
 //1. ',' 후 두줄로 나눈다
-public void insertCoin(String name, String game, Lond id, Long coinNumber, 
-											Long trynumber .....)
+public void insertCoin(String name, String game, Long id, Long coinNumber, 
+			Long tryNumber .....)
 //2. 연산자 앞에서 두줄로 나눈다
 if (a + b + c + d + e + f + g + h + j
-		* (a + b + c) != 0){
-	....;
+    * (a + b + c) != 0){
+        ....;
 }
 //3. 위의 예제와 같이 앞줄과 같은 레벨의 식이 시작되는 줄은 앞줄과 들여쓰기로 일치시킨다
 //bad example
@@ -86,7 +86,7 @@ if (a + b + c + d + e + f + g + h + j
 - 각각의 파일이 시작될 때와 메서드 전에 사용된다
 - 메서드 안에 존재하는 블록 주석은 주석이 설명하는 코드와 같은 단위로 들여쓰기를 해야한다
 ```java
-public class ApiContreoller(){
+public class ApiController(){
  public void getName(){
 	/*
 	 이름을return 한다
